@@ -1,9 +1,10 @@
 body {
-  background: url(car-bounce.gif);
-  background-size: 100% 100%;
+  /* background: url(car-bounce.gif);
+  background-size: 100% 100%; */
+background-image:linear-gradient( rgb(155, 187, 31), rgb(55, 166, 166));
 }
 .h2Kolor {
-  background: -webkit-linear-gradient(#cc1c1c, #b5fc10);
+  background: -webkit-linear-gradient(rgb(55, 166, 166), rgb(155, 187, 31));
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -18,8 +19,8 @@ h2{
 
 .tile{
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    color: rgb(240, 236, 227);
-    background-color: rgb(67, 67, 67);
+    color: rgb(67, 67, 67);
+    background-color: rgb(255, 246, 210);
     margin: 5px;
     padding: 8px;
     border-radius: 10px; 
@@ -49,7 +50,6 @@ img {
 
 .itemSocial{
     width: 25%;
-  
 }
 /* SEKCJA KARTY */
 
@@ -63,8 +63,8 @@ img {
 
 .karty{
    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    color: rgb(240, 236, 227);
-    background-color: rgb(67, 67, 67);
+    color: rgb(67, 67, 67);
+    background-color: rgb(255, 246, 210);
     margin: 5px;
     padding: 8px;
     border-radius: 10px; 
@@ -81,8 +81,8 @@ img {
 /* SEKCJA INTERLOCK */
 .interlock{
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    color: rgb(240, 236, 227);
-    background-color: rgb(67, 67, 67);
+    color: rgb(67, 67, 67);
+    background-color: rgb(255, 246, 210);
     padding: 8px;
 }
 
@@ -112,12 +112,12 @@ img {
 .div4::before{
   left:0;
   bottom:0;
-  background:radial-gradient(circle at 100% 0, transparent 10px, rgb(67, 67, 67) 10px);
+  background:radial-gradient(circle at 100% 0, transparent 10px, rgb(255, 246, 210) 10px);
 }
 .div4::after{
   right:0;
   top:0;
-  background:radial-gradient(circle at 0 100%, transparent 10px, rgb(67, 67, 67) 10px);
+  background:radial-gradient(circle at 0 100%, transparent 10px, rgb(255, 246, 210) 10px);
 }
 
 .div6{
@@ -151,7 +151,7 @@ img {
 
 input[type="range"] {
   margin: 0;
-  background: linear-gradient(90deg, rgb(255, 68, 25) 0%, rgb(244, 241, 48) 50%, rgb(57, 255, 39) 100%);
+  background: linear-gradient(90deg,rgb(55, 166, 166), rgb(155, 187, 31));
   -webkit-appearance: none;
   border-radius: 20px;
 }
@@ -165,11 +165,11 @@ input[type="range"] {
 }
 
 button{
-  background-image: linear-gradient(90deg, rgb(175, 76, 76) 0%, rgb(53, 159, 47) 100%);
+  background-image: linear-gradient( rgb(155, 187, 31), rgb(55, 166, 166));
   outline: none;
   border: none;
   border-radius: 20px;
   padding: 5px;
   margin: 5px;
-  color: rgb(240, 236, 227);
+  color: rgb(67, 67, 67)
 }
